@@ -39,3 +39,7 @@
 [15:05:05] maxCommitCount：2
 [15:05:12][error] 获取更新失败~
 [15:05:12][error] Error: fatal: unable to access 'https://github.com/xxxily/auto-commit/': LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to github.com:443
+[15:05:16][error] 获取更新失败~
+[15:05:16][error] Error: fatal: unable to access 'https://github.com/xxxily/auto-commit/': LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to github.com:443
+[15:05:16] auto commit
+[15:05:16] maxCommitCount：8
